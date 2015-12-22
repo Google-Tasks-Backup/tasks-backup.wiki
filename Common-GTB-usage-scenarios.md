@@ -1,5 +1,5 @@
-* [Using GTB and GTI to copy tasks between two different Google accounts](#Using-GTB-and-GTI-to-copy-tasks-between-two-different-Google-accounts)
-* [Using GTI to restore tasks from a previous GTB backup](#Using-GTI-to-restore-tasks-from-a-previous-GTB-backup)
+* [Using GTB and GTI to copy tasks between two different Google accounts](#using-gtb-and-gti-to-copy-tasks-between-two-different-google-accounts)
+* [Using GTI to restore tasks from a previous GTB backup](#using-gti-to-restore-tasks-from-a-previous-gtb-backup)
 * [Notes](#notes)
 
 ***
