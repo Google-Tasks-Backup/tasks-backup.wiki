@@ -1,10 +1,9 @@
-* [Using GTB and GTI to copy tasks between two different Google accounts](#between-two-accounts)
-* [Using GTI to restore tasks from a previous GTB backup](#restore-from-backup)
+* [Using GTB and GTI to copy tasks between two different Google accounts](#Using-GTB-and-GTI-to-copy-tasks-between-two-different-Google-accounts)
+* [Using GTI to restore tasks from a previous GTB backup](#Using-GTI-to-restore-tasks-from-a-previous-GTB-backup)
 * [Notes](#notes)
 
 ***
 
-(#between-two-accounts)
 ### Using GTB and GTI to copy tasks between two different Google accounts 
 
 One of the most common scenarios is to backup from one account using GTB and then import the tasks into a different account using GTI.
@@ -41,7 +40,7 @@ One of the most common scenarios is to backup from one account using GTB and the
      * If you have not received an email within 24 hours, go to https://import-tasks.appspot.com/progress to check the progress.
 
 ----
-(#restore-from-backup)
+
 ### Using GTI to restore tasks from a previous GTB backup
 
 [GTI](https://import-tasks.appspot.com/) can restore an earlier backup to the same account (e.g. because your tasks have been accidentally deleted or corrupted by an external app):
@@ -58,7 +57,6 @@ One of the most common scenarios is to backup from one account using GTB and the
 
 ----
 
-(#notes)
 ### Notes
 
 1. Due to a limitation of the Google Tasks Server, the default tasklist cannot be deleted, so if there are any tasks in the default tasklist, they will still be there after importing using GTI. 
